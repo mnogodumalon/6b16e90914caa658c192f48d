@@ -1,0 +1,19 @@
+{
+  "TiereDialog.tsx": {
+    "name": "z. B. Bello",
+    "rasse": "z. B. Labrador, Europäisch Kurzhaar",
+    "alter_geschaetzt": "z. B. ca. 3 Jahre",
+    "charakter": "Wie ist das Tier im Umgang?",
+    "tierarztbefunde": "Befunde und Behandlungen des Tierarztes"
+  },
+  "AdoptionsanfragenDialog.tsx": {
+    "tier": "Welches Tier?",
+    "vorname": "z. B. Anna",
+    "nachname": "z. B. Müller",
+    "email": "z. B. anna@beispiel.de",
+    "andere_tiere": "Welche Tiere leben bei dir?",
+    "kinder_alter": "z. B. 4 und 7 Jahre",
+    "erfahrung": "Welche Erfahrung hast du?",
+    "nachricht": "Was möchtest du uns mitteilen?"
+  }
+}

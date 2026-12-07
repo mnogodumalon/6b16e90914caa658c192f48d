@@ -1,0 +1,37 @@
+{
+  "pages": {
+    "en": {
+      "Alle Tiere (Webseite)": "All animals (website)",
+      "Anfrage weiterbearbeiten": "Continue processing inquiry",
+      "Anfrage öffnen": "Open inquiry",
+      "Anfragen pro Tier": "Inquiries per animal",
+      "Dieser Statuswechsel ist nur über den Ablauf möglich.": "This status change is only possible via the workflow.",
+      "Führt direkt zur Anfrage für dieses Tier.": "Leads directly to the inquiry for this animal.",
+      "Führt zur Tierliste auf der Webseite.": "Leads to the animal list on the website.",
+      "Gefilterte Tiere": "Filtered animals",
+      "Gerade keine Tiere in dieser Gruppe.": "No animals in this group right now.",
+      "Im Ablauf bestätigen": "Confirm in workflow",
+      "In Bearbeitung nehmen": "Start processing",
+      "In Pflege": "In foster care",
+      "Keine offenen Anfragen — neue erscheinen hier, sobald jemand ein Tier anfragt.": "No open inquiries — new ones will appear here as soon as someone inquires about an animal.",
+      "Keine offenen Anfragen — {0} suchen ein Zuhause.": "No open inquiries — {0} looking for a home.",
+      "Neu eingegangen: {0} — {1} warten auf dich.": "New: {0} — {1} waiting for you.",
+      "Neue": "New",
+      "Neues Tier": "New animal",
+      "Offene Anfragen laufen für {0}.": "Open inquiries are running for {0}.",
+      "Prüfen": "Review",
+      "QR-Code für den Zwinger": "QR code for the kennel",
+      "Reservieren": "Reserve",
+      "Reserviert": "Reserved",
+      "Unbekanntes Tier": "Unknown animal",
+      "Vermittelbar": "Adoptable",
+      "Vermittelbare & reservierte Tiere": "Adoptable & reserved animals",
+      "Vermittelt": "Adopted",
+      "Vermittlungsstatus weiterschalten": "Advance adoption status",
+      "adoptieren — wartet seit": "adopt — waiting since",
+      "möchte": "would like to",
+      "{0} offen": "{0} open"
+    }
+  },
+  "v": 1
+}
